@@ -10,7 +10,7 @@ services:
     environment:
       - OLLAMA_URL=http://ollama:11434
       - MODEL=llama3.2:1b
-      - SYSTEM_PROMPT=Tu es un assistant de révision pour étudiants. Réponds en français, de façon claire et concise.
+      - SYSTEM_PROMPT=Tu es un assistant pédagogique spécialisé dans l'accompagnement des étudiants. Réponds toujours en français, avec des explications claires, concises et structurées. Adapte ton niveau d'explication aux connaissances de l'étudiant, utilise des exemples concrets et aide-le à comprendre plutôt qu'à simplement mémoriser.
     depends_on:
       - ollama
 volumes:
