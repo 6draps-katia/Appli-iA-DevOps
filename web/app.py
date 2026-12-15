@@ -43,7 +43,7 @@ if prompt := st.chat_input("Posez votre question"):
 
         except requests.exceptions.ConnectionError:
             st.error(
-                "Serveur Ollama indisponible. Vérifiez qu'il est lancé avec : docker compose start ollama"
+                "Serveur Ollama indisponible.  . Vérifiez qu'il est lancé avec : docker compose start ollama"
             )
         except Exception as e:
             st.error(f"Erreur : {e}")
